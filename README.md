@@ -20,7 +20,7 @@
 - **Styling**: Tailwind CSS + CSS Variables
 - **State**: Zustand (+ persist middleware)
 - **Charts**: Recharts
-- **AI**: Anthropic Claude API (`claude-opus-4-6`)
+- **AI**: Gemini API
 - **Fonts**: Syne + DM Sans + DM Mono (Google Fonts)
 - **Icons**: Lucide React
 - **Toast**: React Hot Toast

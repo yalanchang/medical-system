@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MediSight AI — 智慧醫療診斷後台
 
-## Getting Started
 
-First, run the development server:
+## 功能亮點
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+| 功能 | 說明 |
+|---|---|
+| **AI 診斷分析** | 串接 Claude API，分析醫療影像描述，輸出結構化診斷建議 |
+| **即時儀表板** | KPI 卡片、病患流量圖、科別佔比、即時警報 |
+| **病患管理** | 搜尋篩選、狀態標籤、風險評分條、點擊進入詳情 |
+| **多維度雷達圖** | AI 多病變信心指數視覺化 |
+| **生命體徵趨勢** | 心率、血壓、血氧折線圖 |
+| **角色權限** | Zustand persist 登入狀態，支援 doctor/nurse/admin |
+| **Dark Mode** | 全黑深色系設計，CSS variables 主題架構 |
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 技術棧
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: Next.js 14 (App Router + Server Components)
+- **Language**: TypeScript (strict mode)
+- **Styling**: Tailwind CSS + CSS Variables
+- **State**: Zustand (+ persist middleware)
+- **Charts**: Recharts
+- **AI**: Anthropic Claude API (`claude-opus-4-6`)
+- **Fonts**: Syne + DM Sans + DM Mono (Google Fonts)
+- **Icons**: Lucide React
+- **Toast**: React Hot Toast
